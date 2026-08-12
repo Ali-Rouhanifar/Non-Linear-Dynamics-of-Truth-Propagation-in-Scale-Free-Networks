@@ -1,0 +1,5 @@
+Non-Linear Dynamics of Truth Propagation in Scale-Free Networks: A Reward-Function Redesign Approach via High-Centrality Agent Facilitation
+
+Abstract:
+
+Traditional top-down mechanisms for information control in complex networks often encounter systemic resistance, leading to high entropy and misinformation cascades. This paper proposes a novel framework where high-centrality nodes (the "Big Tail") act as Interaction Facilitators rather than Information Dictators. By modeling the network as a Multi-Agent Reinforcement Learning (MARL) environment, we demonstrate that redirecting the reward function from global consensus to local "Specific-Information Accuracy" (SIA) can trigger a phase transition toward truth-alignment. We analyze the impact of edge-weight modulation by high-degree nodes on the convergence stability of the network. Our simulation results suggest that facilitating "correct questioning" through high-eigenvector-centrality agents reduces the cost of system-wide alignment by an order of magnitude compared to traditional broadcasting models.
